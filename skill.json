@@ -1,0 +1,30 @@
+{
+  "name": "environment-model",
+  "title": "Environment Model",
+  "tagline": "Local, preview, staging, production: each with its own data, and nothing reaching prod by accident.",
+  "category": "ops",
+  "version": "1.0.0",
+  "harnesses": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "t3-code"
+  ],
+  "requires": [
+    "git",
+    "sh"
+  ],
+  "works_with": [
+    "infra-audit",
+    "secrets-hygiene",
+    "release-flow",
+    "project-bootstrap"
+  ],
+  "triggers": [
+    "previews use the production database",
+    "database per PR",
+    "separate dev and prod redis",
+    "do I need staging",
+    "anonymise data for dev"
+  ]
+}

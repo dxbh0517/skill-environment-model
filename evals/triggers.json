@@ -1,0 +1,24 @@
+{
+  "should_trigger": [
+    "my vercel previews are hitting the production neon database, how do I give each PR its own db?",
+    "set up proper dev / preview / staging / prod separation for this app, right now everything shares one postgres",
+    "our upstash redis is shared between preview and prod and a preview just flushed the prod cache. fix the setup",
+    "do I actually need a staging environment for a small client site or is preview enough?",
+    "I want realistic data in dev but it's customer PII. how should I anonymise a copy of prod for previews?",
+    "the supabase project is used by both local dev and production, separate them",
+    "preview neon branches are costing me money and never get deleted, sort out their lifecycle",
+    "login on preview deployments redirects to the production domain, the auth url is the same for both envs",
+    "can a preview deployment send real emails or charge stripe live? audit and isolate the side effects in this repo",
+    "design the environment layout for this fly.io + planetscale app"
+  ],
+  "should_not_trigger": [
+    "audit all 20 of my vercel projects and tell me which ones share databases",
+    "I accidentally committed my stripe secret key, help me rotate it",
+    "set up a rolling release and instant rollback for production",
+    "add a pre-push hook that runs the tests",
+    "create a local postgres database for each git worktree automatically",
+    "ship this branch: open the PR, merge and deploy",
+    "write a migration that renames the users.name column without downtime",
+    "my docker volumes take 60GB, clean them up"
+  ]
+}
